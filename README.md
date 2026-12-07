@@ -1,1 +1,2 @@
-# LiyahStock.GD
+# SpiceStock GD
+C++17 inventory prototype for Grenadian shops. Compile: `g++ -std=c++17 main.cpp -o spicestock` then run `./spicestock` (Windows: `spicestock.exe`). Prices are entered in cents. Expiry report uses a user-entered cutoff; dates are numeric and not calendar-validated. Restock requests are FIFO, for stock below 5, replenishing to 20. Inventory and lifetime units sold persist; revenue, profit, undo history and requests reset each session. Markup is based on unit cost. Sample products are fictional. Upload main.cpp, README.md and demo-output.txt to GitHub.
